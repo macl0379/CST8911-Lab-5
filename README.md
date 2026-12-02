@@ -22,40 +22,43 @@
 ![DB & server creation configuration - db additional settings](screenshots/db-add-config.png "DB & server creation configuration - db additional settings")
 *Figure 5: DB & server creation configuration - db additional settings*
 
+![DB & server creation configuration - db tags](screenshots/db-tags.png "DB & server creation configuration - db tags")
+*Figure 6: DB & server creation configuration - db tags*
+
 ![DB & server creation configuration - review](screenshots/db-review.png "DB & server creation configuration - review")
-*Figure 6a: DB & server creation configuration - review*
+*Figure 7a: DB & server creation configuration - review*
 
 ![DB & server creation configuration - review](screenshots/db-review2.png "DB & server creation configuration - review")
-*Figure 6b: DB & server creation configuration - review*
+*Figure 7b: DB & server creation configuration - review*
 
 ## Server Settings
 
 ![Server Settings - overview](screenshots/server-overview.png "DB & server creation configuration - overview")
-*Figure 7: DB & server creation configuration - overview*
+*Figure 8: DB & server creation configuration - overview*
 
 ![Server Settings - networking](screenshots/server-networking.png "Server Settings - networking")
-*Figure 8: Server Settings - networking*
+*Figure 9: Server Settings - networking*
 
 ![Server Settings - Entra Id](screenshots/server-entraid.png "Server Settings - Entra Id")
-*Figure 9: Server Settings - Entra Id*
+*Figure 10: Server Settings - Entra Id*
 
 ## SQL Admin Connection
 
 ![SQL Admin Connection - login screen](screenshots/sql-conn.png "SQL Admin Connection - login screen")
-*Figure 10: SQL Admin Connection - login screen*
+*Figure 11: SQL Admin Connection - login screen*
 
 ![SQL Admin Connection - connection query](screenshots/sql-conn-query.png "SQL Admin Connection - connection query")
-*Figure 11: SQL Admin Connection - connection query*
+*Figure 12: SQL Admin Connection - connection query*
 
 ## Entra Id Connection
 
 ![Entra Id Connection - login screen](screenshots/entra-conn.png "Entra Id Connection - login screen")
-*Figure 12: Entra Id Connection - login screen*
+*Figure 13: Entra Id Connection - login screen*
 
 ![Entra Id Connection - connection query](screenshots/entra-conn-query.png "Entra Id Connection - connection query")
-*Figure 13: Entra Id Connection - connection query*
+*Figure 14: Entra Id Connection - connection query*
 
 ## Resource Cleanup
 
 ![Resource cleanup](screenshots/resource-cleanup.png "Resource cleanup")
-*Figure 14: Resource cleanup*
+*Figure 15: Resource cleanup*
